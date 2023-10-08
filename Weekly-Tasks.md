@@ -1,11 +1,11 @@
 ### Weekly submission and peer reviews (in total max. 32 points)
 
-**Step 1: 
+**Step 1: <br>
 Report your team’s weekly progress in discussion as a blog post**
 <br>
 Blog post contains: description of what you have learned in this week, and links to your project artifacts, such as UML drawing, use case description, burndown chart, Kanban board, etc.
 
-**Step 2: 
+**Step 2: <br>
 Comment at least 2 other teams blog posts**
 <br>
 Comment contains: feedback on their blog posts
