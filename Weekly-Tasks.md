@@ -1,4 +1,4 @@
-# Week 1
+## Week 1
 <br>
 1. Setup Team<br>
 2. Agree on your project idea and tech-stack<br>
@@ -7,6 +7,6 @@
 5. Book e-Portfolio topic<br>
 <br>
 <br>
-# Week 2
+## Week 2
 <br>
 1. ???
