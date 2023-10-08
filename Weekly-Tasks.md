@@ -1,4 +1,4 @@
-### Weekly submission and peer reviews (in total max. 32 points)
+## Weekly submission and peer reviews (in total max. 32 points)
 
 **Step 1: <br>
 Report your team’s weekly progress in discussion as a blog post**
