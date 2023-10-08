@@ -15,6 +15,7 @@ Every members own responsability
 <br>
 Blog post contains: description of what you have learned in this week, and links to your project artifacts, such as UML drawing, use case description, burndown chart, Kanban board, etc.
 <br>
+
 **Step 2: Comment at least 2 other teams blog posts
 <br>
 Comment contains: feedback on their blog posts
