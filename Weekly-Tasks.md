@@ -1,9 +1,9 @@
 ## Weekly submission and peer reviews
 
-**[TODO] Report your team’s weekly progress in discussion as a blog post** <br><br>
+**[->] Report your team’s weekly progress in discussion as a blog post** <br><br>
 Blog post contains: _description of what you have learned in this week, and links to your project artifacts, such as UML drawing, use case description, burndown chart, Kanban board, etc._
 <br><br><br>
-**[TODO] Comment at least 2 other teams blog posts** <br><br>
+**[->] Comment at least 2 other teams blog posts** <br><br>
 Comment contains: _feedback on their blog posts._
 
 
