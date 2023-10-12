@@ -1,5 +1,6 @@
-Welcome to the CookHub wiki!
-<br>
+** Welcome to the CookHub wiki! **
+
+<br><br>
 CookHub is intended to be an online recipe book that can store its own recipes in a database, suggest recipes via the OpenAI API, can save your own created recipes, and create a shopping list from an existing recipe.
 <br><br>
    
