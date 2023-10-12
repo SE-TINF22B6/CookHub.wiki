@@ -12,7 +12,7 @@ Comment contains: feedback on their blog posts
 
 
 ## Week 1
-<br>
+
 1. Setup Team<br>
 2. Agree on your project idea and tech-stack<br>
 3. Explain your idea to instructor to get GitHub space<br>
@@ -22,7 +22,6 @@ Comment contains: feedback on their blog posts
 <br>
 
 ## Week 2
-<br>
 
 **A. Agree on your project rules** <br>
 • Sprint length = two weeks <br>
