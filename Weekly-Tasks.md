@@ -23,7 +23,18 @@ Comment contains: feedback on their blog posts
 
 ## Week 2
 <br>
-1. BEFORE NEXT LECTURE  A. Agree on your project rules • Sprint length, recommendation: two weeks. • When and how long is your sprint change meeting? (review + retrospective + plan)  • How often is your “daily”? Every two days? Three days? • When and how long is your “daily” meeting? • Tipps: it is a best practice to have such meeting in a regular fixed time.  B. Setup and get familiar with your Scrum platform • Initialize your project in GitHub 1. Define sprints 2. Define categories  a. requirement analysis b. design c. implementation d. quality assurance e. deployment f. environment setup g. documentation h. project management 3. Create issue templates: Epic, User Story, Tasks How: https://www.topcoder.com/thrive/articles/projectmanagement-on-github  4. Setup Backlog view headers. Check demoProject  for minimum requirement   • The goal is to be able  1. report your hours by time spent per person  2. report your hours by time spent per category (requirement analysis, design, implementation …) 3. Manage your big work (epic), user stories, and tasks in a hierarchy structure  2  C. Fill in your backlog  • At least 3 realistic epics per team • At least 5 realistic user stories per team • At least 10 tasks per team • Don’t forget estimate efforts, mark categories, assign each task to a team member, and define criteria   D. Run the first Sprint meeting – What to be done in your first Sprint • Define your sprint backlog • Everyone pulls own tasks in the first sprint in Kanban (Todo column)  • Hint: the tasks could be preparation work, e.g., setup API development environment. These tasks may not directly implement a function for end user, but you need to complete these tasks to eventually deliver the software. <br> 
+**A. Agree on your project rules** <br>
+• Sprint length = two weeks <br>
+• When and how long is your sprint change meeting? (review + retrospective + plan)  <br>
+• How often is your “daily”? Every two days? Three days? <br>
+• When and how long is your “daily” meeting? <br>
+• Tipps: it is a best practice to have such meeting in a regular fixed time.  <br>
+<br>
+**B. Setup and get familiar with your Scrum platform** <br>
+Initialize your project in GitHub, Define sprints, Define categories, requirement analysis, design, implementation, quality assurance, deployment, environment setup, documentation, project management, Create issue templates: Epic & User Story & Tasks, Setup Backlog view headers, report your hours by time spent per person, report your hours by time spent per category, Manage your big work (epic) & user stories & tasks in a hierarchy structure, Fill in your backlog (At least 3 realistic epics per team) & (At least 5 realistic user stories per team) & (At least 10 tasks per team), mark categories, assign each task to a team member, define criteria <br> 
+<br>
+**C. Run the first Sprint meeting <br>
+What to be done in your first Sprint • Define your sprint backlog • Everyone pulls own tasks in the first sprint in Kanban (Todo column), setup API development environment <br> 
 <br>
 ### E. Report progress in your blog  
 <img width="333" alt="image" src="https://github.com/SE-TINF22B6/CookHub/assets/113697513/a488b88b-eabd-4971-b633-0da499d25438"> <br>
