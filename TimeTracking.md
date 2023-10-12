@@ -1,4 +1,4 @@
-## First Week
+## First Sprint
 
 ### Arbeitszeiten
 
