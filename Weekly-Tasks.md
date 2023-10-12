@@ -30,8 +30,8 @@ Comment contains: _feedback on their blog posts._
 • Create issue templates: Epic & User Story & Tasks, Setup Backlog & view headers, setup fo report your hours by time spent per person & hours by time spent per category, Fill in your backlog (At least 3 realistic epics per team) & (At least 5 realistic user stories per team) & (At least 10 tasks per team), mark categories, assign each task to a team member, define criteria <br><br>
 
 **C. Run the first Sprint meeting** <br>
-• What to be done in your first Sprint 
-• ✅ Define your sprint backlog 
+• What to be done in your first Sprint <br>
+• ✅ Define your sprint backlog <br>
 • Everyone pulls own tasks in the first sprint in Kanban (Todo column), setup API development environment 
 
 <br><br>
