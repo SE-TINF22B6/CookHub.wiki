@@ -1,9 +1,9 @@
 ## Weekly submission and peer reviews
 
-**Step 1: Report your team’s weekly progress in discussion as a blog post** <br>
+**[o] Step 1: Report your team’s weekly progress in discussion as a blog post** <br>
 Blog post contains: _description of what you have learned in this week, and links to your project artifacts, such as UML drawing, use case description, burndown chart, Kanban board, etc._
 
-**Step 2: Comment at least 2 other teams blog posts** <br>
+**[o] Step 2: Comment at least 2 other teams blog posts** <br>
 Comment contains: _feedback on their blog posts._
 
 
