@@ -27,13 +27,26 @@ Comment contains: _feedback on their blog posts._
 
 **B. Setup and get familiar with your Scrum platform** <br>
 • Initialize your project in GitHub: Define sprints, Define categories, requirement analysis, design, implementation, deployment, environment setup, documentation <br>
-• Create issue templates: Epic & User Story & Tasks, Setup Backlog view headers, report your hours by time spent per person, report your hours by time spent per category, Manage your big work (epic) & user stories & tasks in a hierarchy structure, Fill in your backlog (At least 3 realistic epics per team) & (At least 5 realistic user stories per team) & (At least 10 tasks per team), mark categories, assign each task to a team member, define criteria <br> 
+• Create issue templates: Epic & User Story & Tasks, Setup Backlog view headers, report your hours by time spent per person, report your hours by time spent per category, Manage your big work (epic) & user stories & tasks in a hierarchy structure, Fill in your backlog (At least 3 realistic epics per team) & (At least 5 realistic user stories per team) & (At least 10 tasks per team), mark categories, assign each task to a team member, define criteria <br><br>
+
 **C. Run the first Sprint meeting** <br>
 • What to be done in your first Sprint 
 • Define your sprint backlog 
-• Everyone pulls own tasks in the first sprint in Kanban (Todo column), setup API development environment <br> 
-<br>
-### E. Report progress in your blog  
+• Everyone pulls own tasks in the first sprint in Kanban (Todo column), setup API development environment 
+
+<br><br>
+
+**E. Report progress in your blog** <br>
+This week’s report/blog should cover: <br>
+1. Introduction of your team, including the major role(s) for each team member. Example (not necessary to be a table): <br> 
 <img width="333" alt="image" src="https://github.com/SE-TINF22B6/CookHub/assets/113697513/a488b88b-eabd-4971-b633-0da499d25438"> <br>
-<br>
-• This week’s report/blog (use GitHub Discussion) should cover: 1. Introduction of your team, including the major role(s) for each team member. Example (not necessary to be a table): 2. Vision of your project 3. Techniques/platforms plan to be used 4. Scrum setup: platform to use, Sprint length, etc. 5. Sprint 1 backlog 6. Post a screenshot of your Kanban • Leave some buffer time for others to review your blog! F. Review two other blogs  • Provide comments to those two blogs 
+2. Vision of your project <br>
+3. Techniques/platforms plan to be used <br>
+4. Scrum setup: platform to use, Sprint length, etc. <br>
+5. Sprint 1 backlog <br>
+6. Post a screenshot of your Kanban <br>
+
+<br><br>
+
+**F. Review two other blogs**  <br><br>
+• Provide comments to those two blogs 
