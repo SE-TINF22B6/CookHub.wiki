@@ -23,18 +23,15 @@ Comment contains: feedback on their blog posts
 
 ## Week 2
 <br>
-** A. Agree on your project rules ** <br>
+**A. Agree on your project rules** <br>
 • Sprint length = two weeks <br>
-• When and how long is your sprint change meeting? (review + retrospective + plan)  <br>
-• How often is your “daily”? Every two days? Three days? <br>
-• When and how long is your “daily” meeting? <br>
-• Tipps: it is a best practice to have such meeting in a regular fixed time.  <br>
+• When/how long is your sprint meeting? {review + retrospective + plan} = {20, 15, 90} <br>
+• How often is your daily? = On demand in addition to weekly <br>
 <br>
-** B. Setup and get familiar with your Scrum platform ** <br>
-• Initialize your project in GitHub: Define sprints, Define categories, requirement analysis, design, implementation, deployment, environment setup, documentation, project management <br>
+**B. Setup and get familiar with your Scrum platform** <br>
+• Initialize your project in GitHub: Define sprints, Define categories, requirement analysis, design, implementation, deployment, environment setup, documentation <br>
 • Create issue templates: Epic & User Story & Tasks, Setup Backlog view headers, report your hours by time spent per person, report your hours by time spent per category, Manage your big work (epic) & user stories & tasks in a hierarchy structure, Fill in your backlog (At least 3 realistic epics per team) & (At least 5 realistic user stories per team) & (At least 10 tasks per team), mark categories, assign each task to a team member, define criteria <br> 
-<br>
-**C. Run the first Sprint meeting <br>
+**C. Run the first Sprint meeting** <br>
 What to be done in your first Sprint • Define your sprint backlog • Everyone pulls own tasks in the first sprint in Kanban (Todo column), setup API development environment <br> 
 <br>
 ### E. Report progress in your blog  
