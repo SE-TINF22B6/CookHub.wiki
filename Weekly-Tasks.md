@@ -9,11 +9,11 @@ Comment contains: _feedback on their blog posts._
 
 ## Week 1
 
-1. Setup Team<br>
-2. Agree on your project idea and tech-stack<br>
-3. Explain your idea to instructor to get GitHub space<br>
-4. Send project name & members to instructor<br>
-5. Book e-Portfolio topic<br>
+• Setup Team<br>
+• Agree on your project idea and tech-stack<br>
+• Explain your idea to instructor to get GitHub space<br>
+• Send project name & members to instructor<br>
+• Book e-Portfolio topic<br>
 <br>
 <br>
 
