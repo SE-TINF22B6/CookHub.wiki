@@ -1,37 +1,37 @@
 ## Weekly submission and peer reviews
 
-**[->] Report your team’s weekly progress in discussion as a blog post** <br>
+**↻ Report your team’s weekly progress in discussion as a blog post** <br>
 Blog post contains: _description of what you have learned in this week, and links to your project artifacts, such as UML drawing, use case description, burndown chart, Kanban board, etc._
 <br><br>
-**[->] Comment at least 2 other teams blog posts** <br>
+**↻ Comment at least 2 other teams blog posts** <br>
 Comment contains: _feedback on their blog posts._
 
 
 ## Week 1
 
-• Setup Team<br>
-• Agree on your project idea and tech-stack<br>
-• Explain your idea to instructor to get GitHub space<br>
-• Send project name & members to instructor<br>
-• Book e-Portfolio topic<br>
+• ✅ Setup Team<br> 
+• ✅ Agree on your project idea and tech-stack<br>
+• ✅ Explain your idea to instructor to get GitHub space<br>
+• ✅ Send project name & members to instructor<br>
+• ✅ Book e-Portfolio topic<br>
 <br>
 <br>
 
 ## Week 2
 
 **A. Agree on your project rules** <br>
-• Sprint length = two weeks <br>
-• When/how long is your sprint meeting? {review + retrospective + plan} = {20, 15, 90} <br>
-• How often is your daily? = On demand in addition to weekly <br>
+• ✅ Sprint length = two weeks <br>
+• ✅ When/how long is your sprint meeting? {review + retrospective + plan} = {20, 15, 90} <br>
+• ✅ How often is your daily? = On demand in addition to weekly <br>
 <br>
 
 **B. Setup and get familiar with your Scrum platform** <br>
-• Initialize your project in GitHub: Define sprints, Define categories, requirement analysis, design, implementation, deployment, environment setup, documentation <br>
-• Create issue templates: Epic & User Story & Tasks, Setup Backlog view headers, report your hours by time spent per person, report your hours by time spent per category, Manage your big work (epic) & user stories & tasks in a hierarchy structure, Fill in your backlog (At least 3 realistic epics per team) & (At least 5 realistic user stories per team) & (At least 10 tasks per team), mark categories, assign each task to a team member, define criteria <br><br>
+• Initialize your project in GitHub: x Define sprints, Define categories, requirement analysis, x design, implementation, environment setup, documentation <br>
+• Create issue templates: Epic & User Story & Tasks, Setup Backlog & view headers, setup fo report your hours by time spent per person & hours by time spent per category, Fill in your backlog (At least 3 realistic epics per team) & (At least 5 realistic user stories per team) & (At least 10 tasks per team), mark categories, assign each task to a team member, define criteria <br><br>
 
 **C. Run the first Sprint meeting** <br>
 • What to be done in your first Sprint 
-• Define your sprint backlog 
+• ✅ Define your sprint backlog 
 • Everyone pulls own tasks in the first sprint in Kanban (Todo column), setup API development environment 
 
 <br><br>
