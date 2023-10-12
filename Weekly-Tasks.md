@@ -23,7 +23,7 @@ Comment contains: feedback on their blog posts
 
 ## Week 2
 <br>
-**A. Agree on your project rules** <br>
+**A. Agree on your project rules <br>
 • Sprint length = two weeks <br>
 • When and how long is your sprint change meeting? (review + retrospective + plan)  <br>
 • How often is your “daily”? Every two days? Three days? <br>
