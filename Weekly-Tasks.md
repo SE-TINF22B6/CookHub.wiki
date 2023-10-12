@@ -29,7 +29,9 @@ Comment contains: _feedback on their blog posts._
 • Initialize your project in GitHub: Define sprints, Define categories, requirement analysis, design, implementation, deployment, environment setup, documentation <br>
 • Create issue templates: Epic & User Story & Tasks, Setup Backlog view headers, report your hours by time spent per person, report your hours by time spent per category, Manage your big work (epic) & user stories & tasks in a hierarchy structure, Fill in your backlog (At least 3 realistic epics per team) & (At least 5 realistic user stories per team) & (At least 10 tasks per team), mark categories, assign each task to a team member, define criteria <br> 
 **C. Run the first Sprint meeting** <br>
-What to be done in your first Sprint • Define your sprint backlog • Everyone pulls own tasks in the first sprint in Kanban (Todo column), setup API development environment <br> 
+• What to be done in your first Sprint 
+• Define your sprint backlog 
+• Everyone pulls own tasks in the first sprint in Kanban (Todo column), setup API development environment <br> 
 <br>
 ### E. Report progress in your blog  
 <img width="333" alt="image" src="https://github.com/SE-TINF22B6/CookHub/assets/113697513/a488b88b-eabd-4971-b633-0da499d25438"> <br>
