@@ -31,7 +31,8 @@ Comment contains: feedback on their blog posts
 • Tipps: it is a best practice to have such meeting in a regular fixed time.  <br>
 <br>
 **B. Setup and get familiar with your Scrum platform** <br>
-Initialize your project in GitHub, Define sprints, Define categories, requirement analysis, design, implementation, quality assurance, deployment, environment setup, documentation, project management, Create issue templates: Epic & User Story & Tasks, Setup Backlog view headers, report your hours by time spent per person, report your hours by time spent per category, Manage your big work (epic) & user stories & tasks in a hierarchy structure, Fill in your backlog (At least 3 realistic epics per team) & (At least 5 realistic user stories per team) & (At least 10 tasks per team), mark categories, assign each task to a team member, define criteria <br> 
+• Initialize your project in GitHub: Define sprints, Define categories, requirement analysis, design, implementation, deployment, environment setup, documentation, project management <br>
+• Create issue templates: Epic & User Story & Tasks, Setup Backlog view headers, report your hours by time spent per person, report your hours by time spent per category, Manage your big work (epic) & user stories & tasks in a hierarchy structure, Fill in your backlog (At least 3 realistic epics per team) & (At least 5 realistic user stories per team) & (At least 10 tasks per team), mark categories, assign each task to a team member, define criteria <br> 
 <br>
 **C. Run the first Sprint meeting <br>
 What to be done in your first Sprint • Define your sprint backlog • Everyone pulls own tasks in the first sprint in Kanban (Todo column), setup API development environment <br> 
