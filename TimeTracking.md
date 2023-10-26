@@ -3,7 +3,7 @@
 How to track your time:
 [Zeittracking](https://app.tmetric.com/#/reports/221005/tasks?range=today&groupby=user)
 
-## First Sprint
+## First Week
 
 ### Arbeitszeiten
 
@@ -20,7 +20,7 @@ How to track your time:
 ![FirstWeek Work](https://github.com/SE-TINF22B6/CookHub/assets/115084555/9ad584ca-4a5a-42cf-bc04-f39735cebc6b)
 
 
-## Second Sprint 
+## Second Week
 
 ### Arbeitszeiten
 
@@ -32,7 +32,7 @@ How to track your time:
 ![SecondWeek Work](https://github.com/SE-TINF22B6/CookHub/assets/115084555/092441ad-7935-49ac-93b5-c3ebb5a7aef5)
 
 
-## Third Sprint 
+## Third Week
 
 ### Arbeitszeiten
 
