@@ -1,4 +1,4 @@
-## First Sprint
+# First Sprint
 
 ### Arbeitszeiten
 
