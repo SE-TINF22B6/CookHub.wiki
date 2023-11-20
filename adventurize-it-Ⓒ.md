@@ -1,0 +1,1 @@
+adventurize it Ⓒ is our selling point for the app. It takes recipes, lists of ingredience or just names or description of dishes and converts it to a short adventure story which lifts cooking into a new sphere of experience. Turn your next dinner into a hero saga or let your toddlers enjoy their first cooking experience. 
