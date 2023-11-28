@@ -5,6 +5,7 @@ adventurize it Ⓒ is our selling point for the app. It takes recipes, lists of 
 
 To convert recipes to short adventure stories we use the AI language model ChatGPT4. After several prompt testings we present you our final prompt: 
 <br>
+<br>
 ![image](https://github.com/SE-TINF22B6/CookHub/assets/113697513/dfc880fb-75b4-48c1-bec8-d881090d9769)
 <br>
 <br>
