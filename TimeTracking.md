@@ -8,11 +8,11 @@ How to track your time:
 
 #### Arbeitszeiten
 
-![FirstWeekTime](https://github.com/SE-TINF22B6/CookHub/assets/115084555/857783b5-e870-43a7-aee5-e14838da74df)
+![1](https://github.com/SE-TINF22B6/CookHub/assets/115084555/eeb9cf1a-b341-422c-9489-7321ad916d60)
 
 #### Aufgabenübersicht
 
-![FirstWeek Work](https://github.com/SE-TINF22B6/CookHub/assets/115084555/9ad584ca-4a5a-42cf-bc04-f39735cebc6b)
+![1](https://github.com/SE-TINF22B6/CookHub/assets/115084555/83f3fa76-739c-4ea1-a119-c3093cd4608a)
 
 
 
@@ -20,11 +20,11 @@ How to track your time:
 
 #### Arbeitszeiten
 
-![SecondWeekTime](https://github.com/SE-TINF22B6/CookHub/assets/115084555/a650f57a-6158-42e0-9a23-abf2f2deeff2)
+![2](https://github.com/SE-TINF22B6/CookHub/assets/115084555/7184be1f-ed30-4387-bd66-15f31ee17da9)
 
 #### Aufgabenübersicht
 
-![SecondWeek Work](https://github.com/SE-TINF22B6/CookHub/assets/115084555/092441ad-7935-49ac-93b5-c3ebb5a7aef5)
+![2](https://github.com/SE-TINF22B6/CookHub/assets/115084555/74a4f6f1-1461-4b1e-bb13-968ea6b0873e)
 
 
 
@@ -32,22 +32,22 @@ How to track your time:
 
 #### Arbeitszeiten
 
-![3](https://github.com/SE-TINF22B6/CookHub/assets/115084555/b9ba5915-dd9a-4748-a42f-e496853c2c81)
+![3](https://github.com/SE-TINF22B6/CookHub/assets/115084555/4096e27b-3e20-4375-b7bb-5724e834829e)
 
 #### Aufgabenübersicht
 
-![3](https://github.com/SE-TINF22B6/CookHub/assets/115084555/6dfd0f45-a8fd-46b3-b47f-d2ca2db6c2d3)
+![3](https://github.com/SE-TINF22B6/CookHub/assets/115084555/be24a6c5-160c-459d-9c01-efa2d4044d09)
 
 
 ## Fourth Week
 
 #### Arbeitszeiten
 
-![4](https://github.com/SE-TINF22B6/CookHub/assets/115084555/13503a23-0e8b-45d3-a23a-6bac76695230)
+![4](https://github.com/SE-TINF22B6/CookHub/assets/115084555/0406e0fb-d8d9-47a4-a268-245c9ed5fa13)
 
 #### Aufgabenübersicht
 
-![4](https://github.com/SE-TINF22B6/CookHub/assets/115084555/1757396e-d3fa-447a-84f4-718abb8cf253)
+![4](https://github.com/SE-TINF22B6/CookHub/assets/115084555/7a9678ef-7ecd-4329-a8d9-22a4b33b35cb)
 
 
 
