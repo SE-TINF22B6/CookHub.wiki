@@ -36,11 +36,11 @@ How to track your time:
 
 ### Arbeitszeiten
 
-![ThirdWeekTime](https://github.com/SE-TINF22B6/CookHub/assets/115084555/b7396eb8-e219-46d4-a992-d105696bbff5)
+![3](https://github.com/SE-TINF22B6/CookHub/assets/115084555/b9ba5915-dd9a-4748-a42f-e496853c2c81)
 
 
 ### Aufgabenübersicht
 
-![ThirdWeek Work](https://github.com/SE-TINF22B6/CookHub/assets/115084555/ef84d4da-fa50-4dcc-925a-fd4634e7c050)
+![3](https://github.com/SE-TINF22B6/CookHub/assets/115084555/6dfd0f45-a8fd-46b3-b47f-d2ca2db6c2d3)
 
 
