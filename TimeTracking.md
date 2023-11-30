@@ -60,3 +60,15 @@ How to track your time:
 #### Aufgabenübersicht
 
 ![5](https://github.com/SE-TINF22B6/CookHub/assets/115084555/48bdef48-892f-40e3-81d4-6aac35cbfd99)
+
+
+
+## Sixth Week 
+
+#### Arbeitszeiten
+
+![6](https://github.com/SE-TINF22B6/CookHub/assets/115084555/abc08701-0ec8-4a3d-9c31-35e7bb0dd9f4)
+
+#### Aufgabenübersicht
+
+![6](https://github.com/SE-TINF22B6/CookHub/assets/115084555/33143a81-4bd2-4ea8-9f5d-5ebd18baa999)
