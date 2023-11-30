@@ -51,3 +51,12 @@ How to track your time:
 
 
 
+## Fifth Week 
+
+#### Arbeitszeiten
+
+![5](https://github.com/SE-TINF22B6/CookHub/assets/115084555/b70f59f5-7f04-4f64-90d1-c0da95ef98da)
+
+#### Aufgabenübersicht
+
+![5](https://github.com/SE-TINF22B6/CookHub/assets/115084555/45b1b5b8-1db7-4c2b-bb7c-8cb34c5bed21)
