@@ -55,8 +55,8 @@ How to track your time:
 
 #### Arbeitszeiten
 
-![5](https://github.com/SE-TINF22B6/CookHub/assets/115084555/b70f59f5-7f04-4f64-90d1-c0da95ef98da)
+![5](https://github.com/SE-TINF22B6/CookHub/assets/115084555/b331e2dd-2ee7-4642-8027-9ac668941bdc)
 
 #### Aufgabenübersicht
 
-![5](https://github.com/SE-TINF22B6/CookHub/assets/115084555/45b1b5b8-1db7-4c2b-bb7c-8cb34c5bed21)
+![5](https://github.com/SE-TINF22B6/CookHub/assets/115084555/48bdef48-892f-40e3-81d4-6aac35cbfd99)
