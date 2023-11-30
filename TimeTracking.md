@@ -84,3 +84,15 @@ How to track your time:
 #### Aufgabenübersicht
 
 ![7](https://github.com/SE-TINF22B6/CookHub/assets/115084555/5212e7ac-2459-41ec-ad75-780248142bca)
+
+
+
+## Eighth Week 
+
+#### Arbeitszeiten
+
+![8](https://github.com/SE-TINF22B6/CookHub/assets/115084555/1e397ba1-fdbb-4401-8886-e528b646ee2a)
+
+#### Aufgabenübersicht
+
+![8](https://github.com/SE-TINF22B6/CookHub/assets/115084555/dc7be122-0605-4b2f-857b-efca09774b8e)
