@@ -1,3 +1,7 @@
+## Our tech stack:
+![React, ASP.NET Core, PostgreSQL](https://github.com/SE-TINF22B6/CookHub/assets/77683850/986d59aa-00c7-491f-8740-b4a0efc1c10b)
+
+## List of all tools, platforms, techniques:
 ### CI/CD:
 - _Git_ (GitHub)
 - _GitHub actions_
