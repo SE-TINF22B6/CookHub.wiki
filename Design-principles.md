@@ -18,3 +18,6 @@ Instead of our classes creating their dependencies themselves, they only define 
 E.g. The `UserController` class depends on the `UserService` class, which handles all the logic when managing user data. Therefore, we define that the constructor of `UserController` takes a `UserService` as a parameter. To automatically resolve the dependency, we then configure the IoC container with the following instruction: `services.AddTransient<UserService>();`. This will have the effect that everytime a user request comes in and a new `UserController` instance gets created, a new instance of `UserService` will automatically be passed through the constructor.
 
 The decoupling of classed achieved by this principle makes the replacement of whole modules very simple. And when testing code, we can just pass a different object through the constructor, which makes the mocking of dependencies a lot easier.
+
+# Visualization in class diagram
+![class-diagram-with design-principles](https://github.com/SE-TINF22B6/CookHub/assets/77683850/8591f22f-92da-4739-8ae8-8a44928a21c9)
