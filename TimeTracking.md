@@ -110,7 +110,7 @@ Aufgabenübersicht
 
 ![9 tasks](https://github.com/SE-TINF22B6/CookHub/assets/115084555/c6fc9c1c-8b7a-4836-990a-6c77f3a4a306)
 
-#Midterm
+# Midterm
 
 Arbeitszeiten
 
