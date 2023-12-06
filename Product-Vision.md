@@ -11,4 +11,5 @@ hopefully all other cooking apps of our customers in the long term. Because we�
 just recipes - we’ve got EATventures Ⓒ.
 <br><br>
    
-![CookHub_Logo_final2 - Kopie](https://github.com/SE-TINF22B6/CookHub/assets/113697513/73705b1a-311a-4901-bf62-852dbf14e108)
+![image](https://github.com/SE-TINF22B6/CookHub/assets/113697513/1507a3c3-2646-45b4-8382-0633b98c77fd)
+
