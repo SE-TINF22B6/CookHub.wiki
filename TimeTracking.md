@@ -96,3 +96,16 @@ Arbeitszeiten
 Aufgabenübersicht
 
 ![8](https://github.com/SE-TINF22B6/CookHub/assets/115084555/dc7be122-0605-4b2f-857b-efca09774b8e)
+
+
+
+
+## Ninth Week 
+
+Arbeitszeiten
+
+![9](https://github.com/SE-TINF22B6/CookHub/assets/115084555/94f0ae0e-7449-4fa3-9113-27354ad749f1)
+
+Aufgabenübersicht
+
+![9 tasks](https://github.com/SE-TINF22B6/CookHub/assets/115084555/c5317042-9a1f-4c40-8898-baa5d89466e4)
