@@ -104,8 +104,17 @@ Aufgabenübersicht
 
 Arbeitszeiten
 
-![9](https://github.com/SE-TINF22B6/CookHub/assets/115084555/94f0ae0e-7449-4fa3-9113-27354ad749f1)
+![9](https://github.com/SE-TINF22B6/CookHub/assets/115084555/599bc4c0-90bc-4122-a4c9-0108b55963b5)
 
 Aufgabenübersicht
 
-![9 tasks](https://github.com/SE-TINF22B6/CookHub/assets/115084555/c5317042-9a1f-4c40-8898-baa5d89466e4)
+![9 tasks](https://github.com/SE-TINF22B6/CookHub/assets/115084555/c6fc9c1c-8b7a-4836-990a-6c77f3a4a306)
+
+#Midterm
+
+Arbeitszeiten
+
+![MidtermTime](https://github.com/SE-TINF22B6/CookHub/assets/115084555/67771e8e-6981-44fc-b0be-fd4a6ec4abea)
+
+![2023-12-05 12_51_49-Window](https://github.com/SE-TINF22B6/CookHub/assets/115084555/5d5d277b-4825-4f75-9b0e-78111d297494)
+
