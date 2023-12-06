@@ -1,6 +1,5 @@
 # ![coollogo_com-12978538](https://github.com/SE-TINF22B6/CookHub/assets/113697513/55263a1a-43ea-4b29-b726-8a45d25ba228)
 -----
-<br>
 
 ![FINDE](https://github.com/SE-TINF22B6/CookHub/assets/113697513/7c591bf8-7aad-4f45-9173-7f17540374d4) 
 ## 100%
