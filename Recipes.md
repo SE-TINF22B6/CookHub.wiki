@@ -106,4 +106,5 @@ This dish is a wonderful combination of simple ingredients that come together to
 
 ## Recipe Prototype
 <br>
+
 ![MyRecipes Prototype](https://github.com/SE-TINF22B6/CookHub/assets/113697513/2a0915fd-c480-4998-8919-1029c55c17f6)
