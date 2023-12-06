@@ -103,3 +103,7 @@ This dish is a wonderful combination of simple ingredients that come together to
 ### 🍴 Lasagna (high) - Layered noodle casserole with Bolognese and béchamel sauce.
 ### 🍴 Tom Kha Gai (medium) - Thai coconut chicken soup.
 ### 🍴 Tiramisu (medium) - Italian dessert with mascarpone and espresso.
+
+## Recipe Prototype
+<br>
+![MyRecipes Prototype](https://github.com/SE-TINF22B6/CookHub/assets/113697513/2a0915fd-c480-4998-8919-1029c55c17f6)
