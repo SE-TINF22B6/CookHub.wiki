@@ -26,7 +26,7 @@ A recipe has always the following fromat:
 
 ![image](https://github.com/SE-TINF22B6/CookHub/assets/113697513/b4d7d2aa-ec3e-4c92-9949-fcd588edd688)
 
-PS: We may still have to have the legal provisions regarding copyright checked by our legal department.
+Legal notice: We may still have to have the legal provisions regarding copyright checked by our legal department.
 
 
 
