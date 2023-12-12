@@ -13,5 +13,3 @@ To convert recipes to short adventure stories we use the AI language model ChatG
 ## Converted Example
 
 ![image](https://github.com/SE-TINF22B6/CookHub/assets/113697513/2a710e83-0d91-4464-9fb1-16729c9ab2f4)
-
-
