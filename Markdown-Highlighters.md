@@ -1,3 +1,4 @@
+
 > [!note]  
 > Highlights information that users should take into account, even when skimming.
 
@@ -5,6 +6,7 @@
 > [!note]
 > Highlights information that users should take into account, even when skimming.
 ```
+
 <br>
 
 > [!important]  
@@ -14,6 +16,7 @@
 > [!important]  
 > Crucial information necessary for users to succeed.
 ```
+
 <br>
 
 > [!tip]
