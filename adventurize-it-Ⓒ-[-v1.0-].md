@@ -42,4 +42,18 @@ A recipe has always the following format including linebreaks and free lines in 
 }
 ```
 
+<br>
+
+After short loading...
+
+![image](https://github.com/SE-TINF22B6/CookHub/assets/113697513/5db270a6-7814-43eb-9e50-73a9e63adc6b)
+
+
+The adventurized text appears to the user. 
+
+![image](https://github.com/SE-TINF22B6/CookHub/assets/113697513/5d8f4fc1-f6e4-4195-97b6-3dbd916d72fb)
+
+
+Then he can insert his own recipe version name and either click on <img src="https://github.com/SE-TINF22B6/CookHub/assets/113697513/c284470a-7120-4976-aa36-e4d8f64e1428" height="20" /> <img src="https://github.com/SE-TINF22B6/CookHub/assets/113697513/fd1616ad-a266-4ca8-bb57-5985de105664" height="20" /> <img src="https://github.com/SE-TINF22B6/CookHub/assets/113697513/81eb8d87-a87b-4d3a-a1e0-da61ee0e3728" height="20" /> to resume.
+
 
