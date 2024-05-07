@@ -1,6 +1,15 @@
 # Final Prompt for ChatGPT
 
-Our new prompt is now more detailed and specific:
+<br>
+
+>[!note]
+>We have adjusted the prompt to be more specific and included line breaks, headlines and the right format to recieve and display.
+
+<br>
+
+After pressing the <img src="https://github.com/SE-TINF22B6/CookHub/assets/113697513/cb7d0172-b8bd-4857-8928-5e8a3cad1abd" width="60" /> button the recipe is being sent to the OpenAI API with the following final prompt:
+
+<br>
 
 ```
 Convert the given recipe into an adventure story. The story should follow the famous hero journey whereas  
@@ -32,3 +41,5 @@ A recipe has always the following format including linebreaks and free lines in 
 <Last step of the adventure with an epic ending of the adventure> 
 }
 ```
+
+
