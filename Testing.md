@@ -2,7 +2,8 @@
 
 > Selenium is a browser automation library. Most often used for testing web-applications, Selenium may be used for any task that requires automating interaction with the browser.
 
-> src: https://www.npmjs.com/package/selenium-webdriver
+> Official Website: https://www.selenium.dev/documentation/webdriver/
+> Instructions: https://www.npmjs.com/package/selenium-webdriver
 
 <br>
 
