@@ -6,7 +6,7 @@
 
 <br>
 
-## ⇨ Setup with npm
+## (1) ⇨ Setup with npm
 
 > Install the Selenium Webdriver via npm in the path:  
 > _C:\Users\<user>\IdeaProjects\CookHub>_
@@ -17,23 +17,14 @@ npm install selenium-webdriver
 
 <br>
 
-## ⇨ Additional Requirements
+## (2) ⇨ Additional Requirements: ( 2.1 | 2.2 )
 
 > You will need to download additional components to work with each of the major browsers. 
 > The drivers for Chrome, Firefox, and Microsoft's IE and Edge web browsers are all standalone executables that should be placed on your system path.
 
-### Installation manually
-
-Browser | Component
--- | --
-Chrome | [chromedriver(.exe)](http://chromedriver.storage.googleapis.com/index.html)
-Internet Explorer | [IEDriverServer.exe](https://www.selenium.dev/downloads/)
-Edge | [MicrosoftWebDriver.msi](http://go.microsoft.com/fwlink/?LinkId=619687)
-Firefox | [geckodriver(.exe)](https://github.com/mozilla/geckodriver/releases/)
-
 <br>
 
-### Installation with WebDriver Manager (_recomended_)
+### (2.1) ⇨ Installation with WebDriver Manager (_recommended_)
 
 > The WebDriver-Manager is an open source tool which automatically downloads the newest version of WebDriver for the required browser.
 > To install go to the path:
@@ -54,10 +45,22 @@ npx webdrivermanager update firefox
 ```
 
 <br>
+<br>
 
-## ⇨ Usage
+### (2.2) ⇨ Installation manually
 
-### Example
+Browser | Component
+-- | --
+Chrome | [chromedriver(.exe)](http://chromedriver.storage.googleapis.com/index.html)
+Internet Explorer | [IEDriverServer.exe](https://www.selenium.dev/downloads/)
+Edge | [MicrosoftWebDriver.msi](http://go.microsoft.com/fwlink/?LinkId=619687)
+Firefox | [geckodriver(.exe)](https://github.com/mozilla/geckodriver/releases/)
+
+<br>
+
+## (3) ⇨ Usage
+
+### (3.1) ⇨ Example
 
 ```ts
 const { Builder, Browser, By, Key, until } = require('selenium-webdriver')
