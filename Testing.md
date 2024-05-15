@@ -31,17 +31,19 @@ npm install selenium-webdriver
 > _C:\Users\<user>\IdeaProjects\CookHub>_
 
 ```npm
-npm install --save-dev webdrivermanager
+npm install --save-dev webdriver-manager
 ```
 
-Install newest chrome WebDriver:
+<br>
+
+> Install newest chrome WebDriver:
 ```npm
-npx webdrivermanager update chrome
+npx webdriver-manager update --chrome=true
 ```
 
-Install newest firefox WebDriver:
+> Install newest firefox WebDriver:
 ```npm
-npx webdrivermanager update firefox
+npx webdriver-manager update --gecko=true
 ```
 
 <br>
