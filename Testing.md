@@ -8,6 +8,9 @@
 
 ## ⇨ Setup with npm
 
+> Install the Selenium Webdriver via npm in the path:  
+> _C:\Users\<user>\IdeaProjects\CookHub>_
+
 ```npm
 npm install selenium-webdriver
 ```
@@ -19,12 +22,36 @@ npm install selenium-webdriver
 > You will need to download additional components to work with each of the major browsers. 
 > The drivers for Chrome, Firefox, and Microsoft's IE and Edge web browsers are all standalone executables that should be placed on your system path.
 
+### Installation manually
+
 Browser | Component
 -- | --
 Chrome | [chromedriver(.exe)](http://chromedriver.storage.googleapis.com/index.html)
 Internet Explorer | [IEDriverServer.exe](https://www.selenium.dev/downloads/)
 Edge | [MicrosoftWebDriver.msi](http://go.microsoft.com/fwlink/?LinkId=619687)
 Firefox | [geckodriver(.exe)](https://github.com/mozilla/geckodriver/releases/)
+
+<br>
+
+### Installation with WebDriver Manager (_recomended_)
+
+> The WebDriver-Manager is an open source tool which automatically downloads the newest version of WebDriver for the required browser.
+> To install go to the path:
+> _C:\Users\<user>\IdeaProjects\CookHub>_
+
+```npm
+npm install --save-dev webdrivermanager
+```
+
+Install newest chrome WebDriver:
+```npm
+npx webdrivermanager update chrome
+```
+
+Install newest firefox WebDriver:
+```npm
+npx webdrivermanager update firefox
+```
 
 <br>
 
