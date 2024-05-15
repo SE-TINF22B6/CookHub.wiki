@@ -7,7 +7,7 @@
 
 <br>
 
-## (1) ⇨ Setup with npm
+## __1__ ⇨ Setup with npm
 
 > Install the Selenium Webdriver via npm in the path:  
 > _C:\Users\<user>\IdeaProjects\CookHub>_
@@ -18,14 +18,14 @@ npm install selenium-webdriver
 
 <br>
 
-## (2) ⇨ Additional Requirements: ( 2.1 | 2.2 )
+## __2__ ⇨ Additional Requirements: __2.1__ | __2.2__ 
 
 > You will need to download additional components to work with each of the major browsers. 
 > The drivers for Chrome, Firefox, and Microsoft's IE and Edge web browsers are all standalone executables that should be placed on your system path.
 
 <br>
 
-### (2.1) ⇨ Installation with WebDriver Manager (_recommended_)
+### __2.1__ ⇨ Installation with WebDriver Manager (_recommended_)
 
 > The WebDriver-Manager is an open source tool which automatically downloads the newest version of WebDriver for the required browser.
 > To install go to the path:
@@ -50,7 +50,7 @@ npx webdriver-manager update --gecko=true
 <br>
 <br>
 
-### (2.2) ⇨ Installation manually
+### __2.2__ ⇨ Installation manually
 
 Browser | Component
 -- | --
@@ -61,9 +61,9 @@ Firefox | [geckodriver(.exe)](https://github.com/mozilla/geckodriver/releases/)
 
 <br>
 
-## (3) ⇨ Usage
+## __3__ ⇨ Usage
 
-### (3.1) ⇨ Example
+### __3.1__ ⇨ Example
 
 ```ts
 const { Builder, Browser, By, Key, until } = require('selenium-webdriver')
@@ -82,7 +82,7 @@ const { Builder, Browser, By, Key, until } = require('selenium-webdriver')
 
 <br>
 
-### Using the Builder API
+### __3.2__ ⇨ Using the Builder API
 
 > The Builder class is your one-stop shop for configuring new WebDriver instances. 
 > Rather than clutter your code with branches for the various browsers, the builder lets you set all options in one flow. When you call `Builder#build()`, all options irrelevant to the selected browser are dropped:
