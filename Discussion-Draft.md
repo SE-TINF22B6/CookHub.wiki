@@ -1,6 +1,6 @@
 Hello backpackers,
 
-Bla bla bla new week... check this out:
+Bla bla bla new week... check it out:
 
 <br>
 
