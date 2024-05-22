@@ -29,3 +29,16 @@ Bla bla bla new week... check it out:
 ## Backend
 
 ✅ Fixed a bug which prevented the user to log out
+
+
+<br>
+
+## Testing
+
+
+
+<br>
+
+## Team Building
+
+< Hier könnte ihr Meme stehen >
