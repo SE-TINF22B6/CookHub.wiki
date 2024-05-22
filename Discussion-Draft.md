@@ -12,7 +12,7 @@ Bla bla bla new week... check it out:
 
 | `Normal view` | `Mobile view` |
 | --- | --- |
-| <img src="https://github.com/SE-TINF22B6/CookHub/assets/113697513/06342e8b-c948-4fc0-b744-254adec3a602" width="700" /> | <img src="https://github.com/SE-TINF22B6/CookHub/assets/113697513/d6459a77-a353-48e0-ba0f-4e801af3e24a" height="400" /> |
+| <img src="https://github.com/SE-TINF22B6/CookHub/assets/113697513/06342e8b-c948-4fc0-b744-254adec3a602" width="600" /> | <img src="https://github.com/SE-TINF22B6/CookHub/assets/113697513/d6459a77-a353-48e0-ba0f-4e801af3e24a" height="400" /> |
 
 <br>
 
