@@ -1,6 +1,6 @@
 Hello backpackers,
 
-Bla bla bla new week... check it out:
+Time is running out guys. Here are the latest updates:
 
 <br>
 
