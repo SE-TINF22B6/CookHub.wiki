@@ -1,8 +1,7 @@
 ### CookHub v1.0
 <br>
 CookHub is intended to be an online recipe book that can store its own recipes in a
-database, suggest recipes via the OpenAI API, can save your own created recipes, and
-create a shopping list from your favorite cooking algorithm. In addition, the OpenAI API allows
+database and can save your own created recipes. In addition, the OpenAI API allows
 a tasty recipe to be turned into an EATventure Ⓒ by wrapping the cooking instructions in an
 automatically generated adventure story to turn simple cooking into a real experience.
 What we plan to deliver
