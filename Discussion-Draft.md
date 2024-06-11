@@ -1,6 +1,6 @@
 Hello backpackers,
 
-Time is running out guys. Here are the latest updates:
+the final update is incomming! No critics allowed in the comments this time. Check it out!
 
 <br>
 
@@ -29,10 +29,6 @@ Time is running out guys. Here are the latest updates:
 <br>
 
 
-## Retroperspective
-
-
-<img src="https://github.com/SE-TINF22B6/CookHub/assets/113697513/10fe1cc3-a0f3-4dc9-8987-411335e5488c" height="800" />
 
 <br>
 <br>
