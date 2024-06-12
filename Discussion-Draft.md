@@ -1,6 +1,6 @@
 Hello backpackers,
 
-This is our **end report** including several links to file- and information locations.
+This is our **final report** including all links to file- and information locations.
 
 <br> <img src="https://github.com/SE-TINF22B6/CookHub/assets/113697513/ffa3f6d2-0d92-441e-9d78-51a62202b6e2" alt="carlos" align="right" width="350" />
 
@@ -11,6 +11,42 @@ This is our **end report** including several links to file- and information loca
 > <img src="https://github.com/SE-TINF22B6/CookHub/assets/113697513/8f38350e-1076-4897-bc16-cc34c823c9ba" alt="wiki_content" width="400" />
 >
 
+
+<br>
+<br>
+
+## Frontend
+
+✅ Several fixes on pages
+
+✅ Implementation of the rest of the functionalities (Save button, LogOut button, Submit button
+
+✅ Endpoint of visited recipes is now connected
+
+✅ Added disclaimer for AI generation usage
+
+✅ Updated info- and confirmation popups
+
+✅ Styled the adeventurize dialog
+
+✅ Implemented delete recipe functionality
+
+✅ Implemented section for liked recipes
+
+✅ SignUp page responsive fix
+
+✅ Own- , Liked- and History of Recipes are now being shown in profile
+
+<br>
+<br>
+
+## Backend
+
+✅ Fixed delete recipe bug
+
+✅ Implemented delete recipe functionality
+
+✅ Better recipe creation validation
 
 <br>
 <br>
@@ -38,12 +74,6 @@ This is our **end report** including several links to file- and information loca
 
 ![image](https://github.com/SE-TINF22B6/CookHub/assets/113697513/54c89714-63d4-42ce-a035-6ab527164153)
 
-
-<br>
-
-<img src="https://github.com/SE-TINF22B6/CookHub/assets/113697513/ccd72d5f-588e-4b8f-be8c-87cf0374033d" alt="srs" width="400" />
-
-
 <br>
 <br>
 
@@ -62,45 +92,14 @@ This is our **end report** including several links to file- and information loca
 <br>
 <br>
 
-
-
-# CI / CD
-
-<br>
-
-✅ Our CI setup is documented in our blog post from [week 5](https://github.com/SE-TINF22B6/CookHub/discussions/45). 
-
-- There you can find links to [config file backend action](https://github.com/SE-TINF22B6/CookHub/blob/main/.github/workflows/dotnet.yml), [config file frontend action](https://github.com/SE-TINF22B6/CookHub/blob/main/.github/workflows/node.js.yml) and the [Readme to the configs](https://github.com/SE-TINF22B6/CookHub/blob/main/.github/workflows/donet.yml_Readme).
-
-<br>
-
-<img src="https://github.com/SE-TINF22B6/CookHub/assets/113697513/c691d8bd-ebd7-4115-b479-02e04d57fe9d" alt="design_patterns" width="400" />
-
-
-<br>
-<br>
-
-
-# Risk Management Table
-
-<br>
-
-✅ To have a look at our risk management table follow this [link](https://github.com/SE-TINF22B6/CookHub/wiki/Risk-management) to our wiki page.
-
-<br>
-
-<img src="https://github.com/SE-TINF22B6/CookHub/assets/77683850/80829312-838d-4ecf-a180-86980b67ddc5" alt="risk" width="400" />
-
-
-<br>
-<br>
-<br>
-
 # Semester 3 Recap
 
+Our mid term conlusion you can find [here](https://github.com/SE-TINF22B6/CookHub/discussions/97).
+
+<br>
 <br>
 
-✅ Last but not least we have made a small development recap of all weeks of 3rd semster:
+# Semester 4 Recap
 
 <br>
 
@@ -162,7 +161,16 @@ This is our **end report** including several links to file- and information loca
 - Update of the srs.md document to include Architecture Significant Requirements (ASR) and clarification of quality attribute requirements using a utility tree
 - Research and testing conducted on specific prompts to enhance resolutions with OpenAI ChatGPT for adventure generation 
 
-<br><br>
+<br>
+<br>
+
+## Team Building
+
+< Hier könnte ihr Meme stehen >
+
+
+<br>
+<br>
 
 See you next time! <img src="https://github.com/SE-TINF22B6/CookHub/assets/113697513/ffa3f6d2-0d92-441e-9d78-51a62202b6e2" alt="carlos" align="right" width="100" />
 
