@@ -109,13 +109,13 @@ Our mid term conlusion you can find [here](https://github.com/SE-TINF22B6/CookHu
 - Our very competent backend team accomplished the impossible by creating endpoints for recipes.
 - It is possible to send requests to the backend enpoints for recipes
 
-### [🔗 Week 2](https://github.com/SE-TINF22B6/CookHub/discussions/25)
+### [🔗 Week 2](https://github.com/SE-TINF22B6/CookHub/discussions/133)
 
 - Implemented a search bar which shows all recipes from database and if there are already adventurized versions of recipe available.
 - API call inculding recipe and predefined prompt is working (answer will not be saved yet).
 - Bug fixing: Lazy loading and UI bugs
 
-### [🔗 Week 3](https://github.com/SE-TINF22B6/CookHub/discussions/39)
+### [🔗 Week 3](https://github.com/SE-TINF22B6/CookHub/discussions/159)
 
 - Stored the API key into a config file to be ignored by git to avoid exposing sensitive data
 - Improved recipe API search function
@@ -126,7 +126,7 @@ Our mid term conlusion you can find [here](https://github.com/SE-TINF22B6/CookHu
 - Implemented a table to show different adventurerized versions of a recipe
 - More bug fixing in frontend
 
-### [🔗 Week 4](https://github.com/SE-TINF22B6/CookHub/discussions/41)
+### [🔗 Week 4](https://github.com/SE-TINF22B6/CookHub/discussions/173)
 
 - Updated prompt for ChatGPT to adventurize recipes to [version 1.0](https://github.com/SE-TINF22B6/CookHub/wiki/adventurize-it-%E2%92%B8-%5B-v1.0-%5D)
 - Created recipe base data for the CookHub recipe catalog
@@ -135,21 +135,58 @@ Our mid term conlusion you can find [here](https://github.com/SE-TINF22B6/CookHu
 - Started team building activities
 
 
-### [🔗 Week 5](https://github.com/SE-TINF22B6/CookHub/discussions/45)
+### [🔗 Week 5](https://github.com/SE-TINF22B6/CookHub/discussions/200)
 
-- 
+- redesigned the FoodForge page 
+- implemented a component which opens a dialog popup with Carlos providing additional information/instruction to the current webpage or its functionality
+- Created Settings Page which will allow the user to make changes of his username, password and profile picture and to delete his account in the future
+- Reworked Profile Page which is planed to show specific user information, recipe favourites, own recipes and recipe history
+- Small design changes on NavBar to increase contrast and visibilty
+- BugFixed Login Page by removing Material UI components and restructured with vanilla HTML and CSS
+- We setup Selenium WebDriver for automated browser testing. Also see our [testing page](https://github.com/SE-TINF22B6/CookHub/wiki/Testing) in our wiki
+- Implemented backend logic for login and authentication functionality
+- Small changes on database mappings to improve performance
+- Team building
 
-### [🔗 Week 6](https://github.com/SE-TINF22B6/CookHub/discussions/47)
 
-- 
+### [🔗 Week 6](https://github.com/SE-TINF22B6/CookHub/discussions/219)
 
-### [🔗 Week 7](https://github.com/SE-TINF22B6/CookHub/discussions/50)
+- Implemented login functionality
+- Fixed misplaced speech bubble of Carlos in the login- and landing page
+- Implemented a Help button and SpeechBubble in Food Forge
+- Replaced static logo in the NavBar with a funky .gif
+- Redesigned NavBar because CookPit didn't like it
+- LEN wrote thousands of millions of API tests with xUnit.NET
+- Adventurized texts are now saveable in the database
+- Created classes for database entities which only include attributes relevant for the frontend
+- Fixed bug preventing creation of recipes
+- Planned about our metrics: Google Lighthouse, DotCover and NDepend
+- [Web Application Monitoring Tools Presentation](https://github.com/SE-TINF22B6/CookHub/blob/main/Project_Doc/Presentation/Web%20application%20monitoring%20tools.pdf)
+- Team building
 
-- 
+### [🔗 Week 7](https://github.com/SE-TINF22B6/CookHub/discussions/244)
 
-### [🔗 Week 8](https://github.com/SE-TINF22B6/CookHub/discussions/70)
+- Fixed some automated redirections from specific pages
+- Made NavBar responsive to switch to mobile view when width < 1100px
+- Reworked several pages to be responsive for PC, Tablet and Mobile: Landing page, Login page, Impressum and AboutUs
+- Adjustments to Carlos_PopUp helper button
+- Fixed a bug which prevented the user to log out
+- Fixed a bug where adventure texts could not be saved in the database
+- We spend some time checking the code to clean it up 
+- Team building
 
-- 
+### [🔗 Week 8](https://github.com/SE-TINF22B6/CookHub/discussions/289)
+
+- Finished liking a recipe functionality
+- Connected endpoint to change username
+- Made the pages responsive: Settings, Profile, FindRecipe and MyRecipes
+- Done Requests for Account Settings Page: change userName, change password, delete Account and change ProfilePicture
+- Some Backend Refactoring
+- Created ViewRecipe Endpoints
+- Created tests for new Account Requests (xUnit .NET)
+- Marc wrote hundreds of millions of Selenium tests
+- Had our team retroperspective
+- Team building, pair programming
 
 <br>
 <br>
