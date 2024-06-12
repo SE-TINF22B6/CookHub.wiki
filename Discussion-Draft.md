@@ -103,63 +103,53 @@ Our mid term conlusion you can find [here](https://github.com/SE-TINF22B6/CookHu
 
 <br>
 
-### [🔗 Week 1](https://github.com/SE-TINF22B6/CookHub/discussions/7)
+### [🔗 Week 1](https://github.com/SE-TINF22B6/CookHub/discussions/123)
 
-- Established team roles
-- Decided on our project idea
-- Discussed and submitted project details to the instructor
-- Initiated project setup on GitHub, including the creation of a wiki
+- We improved our database schema in the backend
+- Our very competent backend team accomplished the impossible by creating endpoints for recipes.
+- It is possible to send requests to the backend enpoints for recipes
 
 ### [🔗 Week 2](https://github.com/SE-TINF22B6/CookHub/discussions/25)
 
-- Introduction of the team
-- Product vision: CookHub as an online recipe book with unique features
-- Technologies chosen for the project
-- Establishment of project rules and setup of scrum platform, including GitHub initialization, issue templates, and sprint meeting details
+- Implemented a search bar which shows all recipes from database and if there are already adventurized versions of recipe available.
+- API call inculding recipe and predefined prompt is working (answer will not be saved yet).
+- Bug fixing: Lazy loading and UI bugs
 
 ### [🔗 Week 3](https://github.com/SE-TINF22B6/CookHub/discussions/39)
 
-- Created our srs.md file with Software Requirements Specification
-- Created UML diagram via draw.io
-- Created login page via figma
-- Created profile page via figma
-- Created settings page via figma
+- Stored the API key into a config file to be ignored by git to avoid exposing sensitive data
+- Improved recipe API search function
+- Added API endpoint for the returning of the top n recipes (e.g. recommendations)
+- Redesign of the page to improve user experience and usage
+- Replaced slider with a radio button group to select recipe difficulty
+- Replaced star rating with a toggleable heart-button
+- Implemented a table to show different adventurerized versions of a recipe
+- More bug fixing in frontend
 
 ### [🔗 Week 4](https://github.com/SE-TINF22B6/CookHub/discussions/41)
 
-- Activity diagrams created for login, logout, and recipe creation.
-- Two sequence diagrams developed for login and OpenAI processes.
-- Overhauled UML, including use-case diagram.
-- Redesigned profile page mockup.
-- Updated srs.md with the added functional requirements
+- Updated prompt for ChatGPT to adventurize recipes to [version 1.0](https://github.com/SE-TINF22B6/CookHub/wiki/adventurize-it-%E2%92%B8-%5B-v1.0-%5D)
+- Created recipe base data for the CookHub recipe catalog
+- Bugfixing in backend: saving database entities, improved serialization for API endpoint results
+- Planning of tests and demo
+- Started team building activities
+
 
 ### [🔗 Week 5](https://github.com/SE-TINF22B6/CookHub/discussions/45)
 
-- Implementation of Testing-Frameworks
-- Implementation of CI/CD workflow
+- 
 
 ### [🔗 Week 6](https://github.com/SE-TINF22B6/CookHub/discussions/47)
 
-- Slight adjustments to project structure
-- Created CRC, ER/EER, and class diagrams
-- Adjusted login and openai sequence diagrams
-- Testing ongoing ChatGPT prompts for wrapping up recipes into adventure stories to determine the best prompts and customer satisfaction
+- 
 
 ### [🔗 Week 7](https://github.com/SE-TINF22B6/CookHub/discussions/50)
 
-- Extended UML class diagram covering the entire application
-- Implemented React components, making MVC structure visible
-- Determined and documented 2 design principles: MVC and Dependency Injection
-- Team agreement to adhere to design principles
-- Progression in coding: added functionality to links on landing page, created Impressum, FAQs, and About Us pages, established -database connections
+- 
 
 ### [🔗 Week 8](https://github.com/SE-TINF22B6/CookHub/discussions/70)
 
-- Introduction of a new team member/mascot, `Chef Carlos`
-- Implementation of the Landing Page mockup design
-- Implementation of the Login Page mockup design
-- Update of the srs.md document to include Architecture Significant Requirements (ASR) and clarification of quality attribute requirements using a utility tree
-- Research and testing conducted on specific prompts to enhance resolutions with OpenAI ChatGPT for adventure generation 
+- 
 
 <br>
 <br>
