@@ -23,8 +23,10 @@ This is our **end report** including several links to file- and information loca
 
 <br>
 
-<img src="https://github.com/SE-TINF22B6/CookHub/assets/113697513/bfc3cc31-eb2b-47c6-ae95-fe54877418bf" alt="wiki"  width="400" />
-![image](https://github.com/SE-TINF22B6/CookHub/assets/113697513/3292a8fa-a0d6-4965-bd9c-9073e50d20ec)
+<img src="https://github.com/SE-TINF22B6/CookHub/assets/113697513/3292a8fa-a0d6-4965-bd9c-9073e50d20ec" alt="wiki"  height="400" /> 
+<img src="https://github.com/SE-TINF22B6/CookHub/assets/113697513/62551494-5092-4f0c-925d-d806335ba4f5" alt="wiki"  height="400" />
+
+
 
 
 <br>
